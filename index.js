@@ -4,7 +4,7 @@ const PORT=8000;
 app.get("/health",(req,res)=>{
      res.status(200).json({
         status: "ok",
-        message: "API is healthy v1"
+        message: "API is healthy"
     });
 })
 
