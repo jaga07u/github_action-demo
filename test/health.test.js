@@ -13,6 +13,6 @@ test("GET /health should return 200", async () => {
     const data = await response.json();
 
     assert.strictEqual(data.status, "ok");
-    assert.strictEqual(data.message, "API is healthy");
+    assert.strictEqual(data.message, "API is healthy1");
 
 });
